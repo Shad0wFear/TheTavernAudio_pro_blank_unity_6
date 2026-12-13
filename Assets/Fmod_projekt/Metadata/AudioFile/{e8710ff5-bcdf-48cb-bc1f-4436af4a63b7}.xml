@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{e8710ff5-bcdf-48cb-bc1f-4436af4a63b7}">
+		<property name="assetPath">
+			<value>Render/stone/stone_step6.flac</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.43672916666666667</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{80d96f4c-be26-44d6-a3da-f99970fee88f}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{ff980b55-a5e4-4592-979e-bb67e2818d4c}">
+		<property name="name">
+			<value>Door_Open_Close</value>
+		</property>
+		<relationship name="folder">
+			<destination>{cda389f6-0c61-46f2-9ddf-aedd4fceceba}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{44a82c7f-8e85-4b07-b7bb-9f89f2d849ad}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{44a82c7f-8e85-4b07-b7bb-9f89f2d849ad}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Open</value>
+			<value>Close</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

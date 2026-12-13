@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{47de6e41-0d2c-4da0-aba2-07f162b3e7b3}">
+		<property name="assetPath">
+			<value>Render/stone/stone_jump2.flac</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.3175</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{80d96f4c-be26-44d6-a3da-f99970fee88f}</destination>
+		</relationship>
+	</object>
+</objects>
